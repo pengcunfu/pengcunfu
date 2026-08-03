@@ -11,397 +11,97 @@
 - 💬 擅长交流：C# / WPF、Go、Python、Cursor / Claude Code
 - 📫 联系我：[pengcunfu.com](https://pengcunfu.com)
 
+`C#` · `.NET` · `Go` · `Python` · `PowerShell` · `Lua` · `TypeScript` · `Vue` · `Git` · `Docker` · `VS Code`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,python,powershell,lua,git,github,vscode,docker" alt="tech stack" />
-</p>
+**Windows 桌面工具**
 
-#### Windows 桌面工具
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**MenuManager**](https://github.com/pengcunfu/MenuManager) | 专业 Windows 右键菜单管理，支持 Win11 样式切换 | C# |
+| [**Clipboard.Net**](https://github.com/pengcunfu/Clipboard.Net) | 熔岩超级剪贴板 — WPF / .NET 10 剪贴板历史管理 | C# |
+| [**sigxor**](https://github.com/pengcunfu/sigxor) | 右 Alt 快捷键语音输入，SenseVoice 本地离线识别 | C# |
+| [**devenv**](https://github.com/pengcunfu/devenv) | Windows 绿色版开发环境管理器：一键启停服务、环境扫描 | C# |
+| [**devbox**](https://github.com/pengcunfu/devbox) | 多语言运行时切换、系统工具与本地/Web 服务一键管理 | C# |
+| [**PasswordManager**](https://github.com/pengcunfu/PasswordManager) | 密码管理工具 | C# |
+| [**NetworkWatch**](https://github.com/pengcunfu/NetworkWatch) | 网络监控工具 | C# |
+| [**WinBootSelfStarting**](https://github.com/pengcunfu/WinBootSelfStarting) | Windows 开机自启管理 | C# |
+| [**HostsfileEdit**](https://github.com/pengcunfu/HostsfileEdit) | Hosts 文件编辑工具 | Vue |
+| [**MarkdownManager**](https://github.com/pengcunfu/MarkdownManager) | 基于 PySide6 的 Markdown 管理工具 | Python |
+| [**ProcessManager**](https://github.com/pengcunfu/ProcessManager) | 进程管理工具 | Python |
+| [**DesktopPet**](https://github.com/pengcunfu/DesktopPet) | 桌面宠物 | Python |
+| [**WiFiPasswordViewer**](https://github.com/pengcunfu/WiFiPasswordViewer) | WiFi 密码查看器 | Python |
+| [**FileLockDetection**](https://github.com/pengcunfu/FileLockDetection) | 文件占用检测 | Python |
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/MenuManager">MenuManager</a></h3>
-      <p>专业 Windows 右键菜单管理，支持 Win11 样式切换</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/Clipboard.Net">Clipboard.Net</a></h3>
-      <p>熔岩超级剪贴板 — WPF / .NET 10 剪贴板历史管理</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/sigxor">sigxor</a></h3>
-      <p>右 Alt 快捷键语音输入，SenseVoice 本地离线识别</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/devenv">devenv</a></h3>
-      <p>Windows 绿色版开发环境管理器：一键启停服务、环境扫描</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/devbox">devbox</a></h3>
-      <p>多语言运行时切换、系统工具与本地/Web 服务一键管理</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/PasswordManager">PasswordManager</a></h3>
-      <p>密码管理工具</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/NetworkWatch">NetworkWatch</a></h3>
-      <p>网络监控工具</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/WinBootSelfStarting">WinBootSelfStarting</a></h3>
-      <p>Windows 开机自启管理</p>
-      <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/HostsfileEdit">HostsfileEdit</a></h3>
-      <p>Hosts 文件编辑工具</p>
-      <img alt="Vue" src="https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/MarkdownManager">MarkdownManager</a></h3>
-      <p>基于 PySide6 的 Markdown 管理工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/ProcessManager">ProcessManager</a></h3>
-      <p>进程管理工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/DesktopPet">DesktopPet</a></h3>
-      <p>桌面宠物</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/WiFiPasswordViewer">WiFiPasswordViewer</a></h3>
-      <p>WiFi 密码查看器</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/FileLockDetection">FileLockDetection</a></h3>
-      <p>文件占用检测</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top"></td>
-    <td width="25%" valign="top"></td>
-  </tr>
-</table>
+**MCP / AI 工具**
 
-#### MCP / AI 工具
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**MySkills**](https://github.com/pengcunfu/MySkills) | Claude Code / Cursor 技能集：一键安装 MySkills 与 gstack | PowerShell |
+| [**go-mcp-request**](https://github.com/pengcunfu/go-mcp-request) | 全功能 HTTP 客户端 MCP 服务器，面向 API / 安全测试 | Go |
+| [**go-mcp-git**](https://github.com/pengcunfu/go-mcp-git) | Git 仓库交互 MCP 服务器，支持完整 Git 工作流 | Go |
+| [**go-mcp-exec-command**](https://github.com/pengcunfu/go-mcp-exec-command) | 命令执行 MCP 服务器 | Go |
+| [**mysql-mcp-server**](https://github.com/pengcunfu/mysql-mcp-server) | 零依赖、开箱即用的 MySQL MCP 服务器 | Go |
+| [**sqlite-mcp-server**](https://github.com/pengcunfu/sqlite-mcp-server) | 零依赖、开箱即用的 SQLite MCP 服务器 | Go |
+| [**pgsql-mcp-server**](https://github.com/pengcunfu/pgsql-mcp-server) | PostgreSQL MCP 服务器 | Go |
+| [**mcp-redis**](https://github.com/pengcunfu/mcp-redis) | Redis MCP 服务器 | Go |
+| [**mcp-client**](https://github.com/pengcunfu/mcp-client) | MCP 客户端 | Python |
+| [**AgentGraph**](https://github.com/pengcunfu/AgentGraph) | Agent 工作流 / 图编排 | TypeScript |
+| [**UnifyAIChat**](https://github.com/pengcunfu/UnifyAIChat) | 统一 AI 聊天客户端 | TypeScript |
+| [**ClaudeApp**](https://github.com/pengcunfu/ClaudeApp) | Claude 应用 | Python |
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/MySkills">MySkills</a></h3>
-      <p>Claude Code / Cursor 技能集：一键安装 MySkills 与 gstack</p>
-      <img alt="PowerShell" src="https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/go-mcp-request">go-mcp-request</a></h3>
-      <p>全功能 HTTP 客户端 MCP 服务器，面向 API / 安全测试</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/go-mcp-git">go-mcp-git</a></h3>
-      <p>Git 仓库交互 MCP 服务器，支持完整 Git 工作流</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/go-mcp-exec-command">go-mcp-exec-command</a></h3>
-      <p>命令执行 MCP 服务器</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/mysql-mcp-server">mysql-mcp-server</a></h3>
-      <p>零依赖、开箱即用的 MySQL MCP 服务器</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/sqlite-mcp-server">sqlite-mcp-server</a></h3>
-      <p>零依赖、开箱即用的 SQLite MCP 服务器</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/pgsql-mcp-server">pgsql-mcp-server</a></h3>
-      <p>PostgreSQL MCP 服务器</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/mcp-redis">mcp-redis</a></h3>
-      <p>Redis MCP 服务器</p>
-      <img alt="Go" src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/mcp-client">mcp-client</a></h3>
-      <p>MCP 客户端</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/AgentGraph">AgentGraph</a></h3>
-      <p>Agent 工作流 / 图编排</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/UnifyAIChat">UnifyAIChat</a></h3>
-      <p>统一 AI 聊天客户端</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/ClaudeApp">ClaudeApp</a></h3>
-      <p>Claude 应用</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-</table>
+**开发环境 / 运维**
 
-#### 开发环境 / 运维
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**DevManager**](https://github.com/pengcunfu/DevManager) | 开发环境管理 | Python |
+| [**DevScripts**](https://github.com/pengcunfu/DevScripts) | 开发脚本集合 | Batchfile |
+| [**DevInstaller**](https://github.com/pengcunfu/DevInstaller) | 开发工具安装器 | — |
+| [**dev-box**](https://github.com/pengcunfu/dev-box) | 开发者工具箱 | Python |
+| [**CodeManager**](https://github.com/pengcunfu/CodeManager) | 代码管理工具 | Python |
+| [**deploy-upload**](https://github.com/pengcunfu/deploy-upload) | 服务器部署上传包 | Python |
+| [**RemoteFile**](https://github.com/pengcunfu/RemoteFile) | 远程文件管理 | Python |
+| [**DatabaseBackup**](https://github.com/pengcunfu/DatabaseBackup) | 数据库备份工具 | Python |
+| [**vscode-mysql-sync**](https://github.com/pengcunfu/vscode-mysql-sync) | 一键同步本地 MySQL 到远程的 VSCode 插件 | TypeScript |
+| [**vscode-workspace-sync**](https://github.com/pengcunfu/vscode-workspace-sync) | 通过 SSH/SFTP 同步工作空间到远程服务器 | TypeScript |
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/DevManager">DevManager</a></h3>
-      <p>开发环境管理</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/DevScripts">DevScripts</a></h3>
-      <p>开发脚本集合</p>
-      <img alt="Batchfile" src="https://img.shields.io/badge/-Batchfile-4D4D4D?style=flat-square&logo=windows&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/DevInstaller">DevInstaller</a></h3>
-      <p>开发工具安装器</p>
-      <img alt="Tool" src="https://img.shields.io/badge/-Tool-6e7681?style=flat-square" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/dev-box">dev-box</a></h3>
-      <p>开发者工具箱</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/CodeManager">CodeManager</a></h3>
-      <p>代码管理工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/deploy-upload">deploy-upload</a></h3>
-      <p>服务器部署上传包</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/RemoteFile">RemoteFile</a></h3>
-      <p>远程文件管理</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/DatabaseBackup">DatabaseBackup</a></h3>
-      <p>数据库备份工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/vscode-mysql-sync">vscode-mysql-sync</a></h3>
-      <p>一键同步本地 MySQL 到远程的 VSCode 插件</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/vscode-workspace-sync">vscode-workspace-sync</a></h3>
-      <p>通过 SSH/SFTP 同步工作空间到远程服务器</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="25%" valign="top"></td>
-    <td width="25%" valign="top"></td>
-  </tr>
-</table>
+**Web / 应用**
 
-#### Web / 应用
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**fireneb-shop**](https://github.com/pengcunfu/fireneb-shop) | 炎序星图 | PHP |
+| [**fireneb-aihub**](https://github.com/pengcunfu/fireneb-aihub) | FireNeb AI Hub | PHP |
+| [**academic-web**](https://github.com/pengcunfu/academic-web) | 学术系统前端 | Vue |
+| [**academic-server**](https://github.com/pengcunfu/academic-server) | 学术系统后端 | Java |
+| [**image-recognition-system**](https://github.com/pengcunfu/image-recognition-system) | 图像识别系统 | Vue |
+| [**weixin-official-accounts**](https://github.com/pengcunfu/weixin-official-accounts) | 微信公众号文章管理助手 | Python |
+| [**GoFile**](https://github.com/pengcunfu/GoFile) | 文件相关 Web 页面 | HTML |
+| [**hugo-blog**](https://github.com/pengcunfu/hugo-blog) | Hugo 博客 | HTML |
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/fireneb-shop">fireneb-shop</a></h3>
-      <p>炎序星图</p>
-      <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/fireneb-aihub">fireneb-aihub</a></h3>
-      <p>FireNeb AI Hub</p>
-      <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/academic-web">academic-web</a></h3>
-      <p>学术系统前端</p>
-      <img alt="Vue" src="https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/academic-server">academic-server</a></h3>
-      <p>学术系统后端</p>
-      <img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/image-recognition-system">image-recognition-system</a></h3>
-      <p>图像识别系统</p>
-      <img alt="Vue" src="https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/weixin-official-accounts">weixin-official-accounts</a></h3>
-      <p>微信公众号文章管理助手</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/GoFile">GoFile</a></h3>
-      <p>文件相关 Web 页面</p>
-      <img alt="HTML" src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/hugo-blog">hugo-blog</a></h3>
-      <p>Hugo 博客</p>
-      <img alt="HTML" src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    </td>
-  </tr>
-</table>
+**机器人 / 智能车**
 
-#### 机器人 / 智能车
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**Yushu_EDU_Robot**](https://github.com/pengcunfu/Yushu_EDU_Robot) | 宇树机器人教育版 | Python |
+| [**YushuRobotEDU**](https://github.com/pengcunfu/YushuRobotEDU) | 宇树机器人教育版服务 | Python |
+| [**YushuRobotPPT2IMG**](https://github.com/pengcunfu/YushuRobotPPT2IMG) | 宇树机器人 PPT 转图片服务 | Python |
+| [**origincar_ws**](https://github.com/pengcunfu/origincar_ws) | 智能车上位机 | Python |
+| [**origincar_client**](https://github.com/pengcunfu/origincar_client) | 智能车客户端 | Python |
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/Yushu_EDU_Robot">Yushu_EDU_Robot</a></h3>
-      <p>宇树机器人教育版</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/YushuRobotEDU">YushuRobotEDU</a></h3>
-      <p>宇树机器人教育版服务</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/YushuRobotPPT2IMG">YushuRobotPPT2IMG</a></h3>
-      <p>宇树机器人 PPT 转图片服务</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/origincar_ws">origincar_ws</a></h3>
-      <p>智能车上位机</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/origincar_client">origincar_client</a></h3>
-      <p>智能车客户端</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top"></td>
-    <td width="25%" valign="top"></td>
-    <td width="25%" valign="top"></td>
-  </tr>
-</table>
+**小工具 / 库 / 学习**
 
-#### 小工具 / 库 / 学习
-
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/lua-docs">lua-docs</a></h3>
-      <p>Lua 语言学习笔记</p>
-      <img alt="Docs" src="https://img.shields.io/badge/-Docs-6e7681?style=flat-square" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/go-docs">go-docs</a></h3>
-      <p>Go 语言学习笔记</p>
-      <img alt="Docs" src="https://img.shields.io/badge/-Docs-6e7681?style=flat-square" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/pcf-config">pcf-config</a></h3>
-      <p>灵活的 Python YAML 配置库，支持热重载</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/http-requests">http-requests</a></h3>
-      <p>基于 Python 的 HTTP 网络请求测试工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/internet-speed-test">internet-speed-test</a></h3>
-      <p>网速测试小工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/UdpDebug">UdpDebug</a></h3>
-      <p>UDP 调试工具</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/image-convert">image-convert</a></h3>
-      <p>图片格式转换</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/GetFileHash">GetFileHash</a></h3>
-      <p>文件哈希计算</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/QRcodeGenerate">QRcodeGenerate</a></h3>
-      <p>二维码生成</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/simple-chat-python">simple-chat-python</a></h3>
-      <p>简易聊天</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/chrome-bookmark-clean">chrome-bookmark-clean</a></h3>
-      <p>Chrome 书签清理</p>
-      <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/clipboard-data">clipboard-data</a></h3>
-      <p>剪贴板数据处理</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/WxMusic">WxMusic</a></h3>
-      <p>微信音乐相关</p>
-      <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-    <td width="25%" valign="top">
-      <h3><a href="https://github.com/pengcunfu/wxmusic-python">wxmusic-python</a></h3>
-      <p>微信音乐（Python）</p>
-      <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td width="25%" valign="top"></td>
-    <td width="25%" valign="top"></td>
-  </tr>
-</table>
+| 项目 | 简介 | 技术 |
+|:---|:---|:---|
+| [**lua-docs**](https://github.com/pengcunfu/lua-docs) | Lua 语言学习笔记 | Docs |
+| [**go-docs**](https://github.com/pengcunfu/go-docs) | Go 语言学习笔记 | Docs |
+| [**pcf-config**](https://github.com/pengcunfu/pcf-config) | 灵活的 Python YAML 配置库，支持热重载 | Python |
+| [**http-requests**](https://github.com/pengcunfu/http-requests) | 基于 Python 的 HTTP 网络请求测试工具 | Python |
+| [**internet-speed-test**](https://github.com/pengcunfu/internet-speed-test) | 网速测试小工具 | Python |
+| [**UdpDebug**](https://github.com/pengcunfu/UdpDebug) | UDP 调试工具 | Python |
+| [**image-convert**](https://github.com/pengcunfu/image-convert) | 图片格式转换 | Python |
+| [**GetFileHash**](https://github.com/pengcunfu/GetFileHash) | 文件哈希计算 | Python |
+| [**QRcodeGenerate**](https://github.com/pengcunfu/QRcodeGenerate) | 二维码生成 | Python |
+| [**simple-chat-python**](https://github.com/pengcunfu/simple-chat-python) | 简易聊天 | Python |
+| [**chrome-bookmark-clean**](https://github.com/pengcunfu/chrome-bookmark-clean) | Chrome 书签清理 | JavaScript |
+| [**clipboard-data**](https://github.com/pengcunfu/clipboard-data) | 剪贴板数据处理 | TypeScript |
+| [**WxMusic**](https://github.com/pengcunfu/WxMusic) | 微信音乐相关 | TypeScript |
+| [**wxmusic-python**](https://github.com/pengcunfu/wxmusic-python) | 微信音乐（Python） | Python |
