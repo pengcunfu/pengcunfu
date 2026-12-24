@@ -4,104 +4,45 @@
 -->
 
 我是一名热爱动手实践的开发者，专注 **Windows 桌面工具**、**Go / MCP** 与 **AI 辅助编程**。  
-平时也会折腾智能车、机器人与各类小工具 —— 把想法变成能用的软件。
+平时也折腾代理工具、网络安全、机器人、智能车与各类小工具 —— 把想法变成能用的软件。
 
-- 🔭 最近在做：[Clipboard.Net](https://github.com/pengcunfu/Clipboard.Net) · [sigxor](https://github.com/pengcunfu/sigxor) · [MySkills](https://github.com/pengcunfu/MySkills)
-- 🌱 持续学习：AI Agent / MCP / 现代 .NET
-- 💬 擅长交流：C# / WPF、Go、Python、Cursor / Claude Code
-- 📫 联系我：[pengcunfu.com](https://pengcunfu.com)
+- 🔭 最近在做：[SigNote](https://github.com/pengcunfu/SigNote) · [TermLink](https://github.com/pengcunfu/TermLink) · [TermWork](https://github.com/pengcunfu/TermWork) · [DevEnv](https://github.com/pengcunfu/DevEnv) · [cuntrubo](https://github.com/pengcunfu/cuntrubo)
+- 🌱 持续学习：AI Agent / MCP / 现代 .NET / 系统与网络
+- 💬 擅长交流：C# / WPF、Go、Python、Vue / TypeScript、Cursor / Claude Code
+- 📫 联系我：[pengcunfu.com](https://pengcunfu.com) · [devenv.cn](https://devenv.cn)
 
-`C#` · `.NET` · `Go` · `Python` · `PowerShell` · `Lua` · `TypeScript` · `Vue` · `Git` · `Docker` · `VS Code`
+`C#` · `.NET` · `WPF` · `Vue` · `TypeScript` · `Go` · `Python` · `PowerShell` · `Git` · `Docker`
 
 **Windows 桌面工具**
 
 | 项目 | 简介 | 技术 |
 |:---|:---|:---|
-| [**MenuManager**](https://github.com/pengcunfu/MenuManager) | 专业 Windows 右键菜单管理，支持 Win11 样式切换 | C# |
-| [**Clipboard.Net**](https://github.com/pengcunfu/Clipboard.Net) | 熔岩超级剪贴板 — WPF / .NET 10 剪贴板历史管理 | C# |
-| [**sigxor**](https://github.com/pengcunfu/sigxor) | 右 Alt 快捷键语音输入，SenseVoice 本地离线识别 | C# |
-| [**devenv**](https://github.com/pengcunfu/devenv) | Windows 绿色版开发环境管理器：一键启停服务、环境扫描 | C# |
-| [**devbox**](https://github.com/pengcunfu/devbox) | 多语言运行时切换、系统工具与本地/Web 服务一键管理 | C# |
-| [**PasswordManager**](https://github.com/pengcunfu/PasswordManager) | 密码管理工具 | C# |
-| [**NetworkWatch**](https://github.com/pengcunfu/NetworkWatch) | 网络监控工具 | C# |
-| [**WinBootSelfStarting**](https://github.com/pengcunfu/WinBootSelfStarting) | Windows 开机自启管理 | C# |
-| [**HostsfileEdit**](https://github.com/pengcunfu/HostsfileEdit) | Hosts 文件编辑工具 | Vue |
-| [**MarkdownManager**](https://github.com/pengcunfu/MarkdownManager) | 基于 PySide6 的 Markdown 管理工具 | Python |
-| [**ProcessManager**](https://github.com/pengcunfu/ProcessManager) | 进程管理工具 | Python |
-| [**DesktopPet**](https://github.com/pengcunfu/DesktopPet) | 桌面宠物 | Python |
-| [**WiFiPasswordViewer**](https://github.com/pengcunfu/WiFiPasswordViewer) | WiFi 密码查看器 | Python |
-| [**FileLockDetection**](https://github.com/pengcunfu/FileLockDetection) | 文件占用检测 | Python |
+| [**SigNote**](https://github.com/pengcunfu/SigNote) | 所见即所得 Markdown 笔记软件，参考 Typora：本地文件夹工作区、多标签、全文搜索与可选自托管同步 | C# / Vue |
+| [**TermWork**](https://github.com/pengcunfu/TermWork) | 燧岚工作台：Windows 多终端 / 多工作空间管理，内置 ConPTY 终端、文件预览编辑、Git 集成与 Claude Code 状态提醒 | C# / Vue |
+| [**TermLink**](https://github.com/pengcunfu/TermLink) | 燧岚终端：Windows 桌面 SSH / SFTP 客户端，多标签分屏、跳板机、代理、端口转发与 SFTP 文件管理 | C# / Vue |
+| [**DevEnv**](https://github.com/pengcunfu/DevEnv) | 燧岚工具箱：Windows 开发环境管理与效率工具箱，服务启停、系统监控、网络诊断、文件处理与日常小工具 | C# / Vue |
+| [**cuntrubo**](https://github.com/pengcunfu/cuntrubo) | 基于 sing-box 的代理客户端，提供 Windows 桌面版与 Linux CLI，支持订阅、智能分流、测速与自动更新 | Go / Vue |
+| [**DesktopPet**](https://github.com/pengcunfu/DesktopPet) | 基于 PySide6 的桌面宠物，支持 64 套皮肤切换与互动 | Python |
 
 **MCP / AI 工具**
 
 | 项目 | 简介 | 技术 |
 |:---|:---|:---|
-| [**MySkills**](https://github.com/pengcunfu/MySkills) | Claude Code / Cursor 技能集：一键安装 MySkills 与 gstack | PowerShell |
-| [**go-mcp-request**](https://github.com/pengcunfu/go-mcp-request) | 全功能 HTTP 客户端 MCP 服务器，面向 API / 安全测试 | Go |
-| [**go-mcp-git**](https://github.com/pengcunfu/go-mcp-git) | Git 仓库交互 MCP 服务器，支持完整 Git 工作流 | Go |
-| [**go-mcp-exec-command**](https://github.com/pengcunfu/go-mcp-exec-command) | 命令执行 MCP 服务器 | Go |
-| [**mysql-mcp-server**](https://github.com/pengcunfu/mysql-mcp-server) | 零依赖、开箱即用的 MySQL MCP 服务器 | Go |
-| [**sqlite-mcp-server**](https://github.com/pengcunfu/sqlite-mcp-server) | 零依赖、开箱即用的 SQLite MCP 服务器 | Go |
-| [**pgsql-mcp-server**](https://github.com/pengcunfu/pgsql-mcp-server) | PostgreSQL MCP 服务器 | Go |
-| [**mcp-redis**](https://github.com/pengcunfu/mcp-redis) | Redis MCP 服务器 | Go |
-| [**mcp-client**](https://github.com/pengcunfu/mcp-client) | MCP 客户端 | Python |
-| [**AgentGraph**](https://github.com/pengcunfu/AgentGraph) | Agent 工作流 / 图编排 | TypeScript |
-| [**UnifyAIChat**](https://github.com/pengcunfu/UnifyAIChat) | 统一 AI 聊天客户端 | TypeScript |
-| [**ClaudeApp**](https://github.com/pengcunfu/ClaudeApp) | Claude 应用 | Python |
+| [**go-mcp-request**](https://github.com/pengcunfu/go-mcp-request) | 全功能 HTTP 客户端 MCP 服务器，面向 API 测试、Web 自动化与安全测试 | Go |
+| [**go-mcp-git**](https://github.com/pengcunfu/go-mcp-git) | Git 仓库交互 MCP 服务器，支持状态查询、差异对比、提交管理与分支操作等完整工作流 | Go |
+| [**go-mcp-exec-command**](https://github.com/pengcunfu/go-mcp-exec-command) | 跨平台命令执行 MCP 服务器，支持 Windows / Linux / macOS | Go |
+| [**mysql-mcp-server**](https://github.com/pengcunfu/mysql-mcp-server) | 零依赖、开箱即用的 MySQL MCP 服务器，单文件可执行程序 | Go |
+| [**sqlite-mcp-server**](https://github.com/pengcunfu/sqlite-mcp-server) | 零依赖、开箱即用的 SQLite MCP 服务器，支持完整 CRUD 操作 | Go |
+| [**pgsql-mcp-server**](https://github.com/pengcunfu/pgsql-mcp-server) | 零依赖、开箱即用的 PostgreSQL MCP 服务器，支持只读模式与查询优化 | Go |
+| [**mcp-redis**](https://github.com/pengcunfu/mcp-redis) | Redis MCP 服务器，覆盖字符串、哈希、列表、集合与有序集合操作 | Go |
+| [**AgentGraph**](https://github.com/pengcunfu/AgentGraph) | AI 对话驱动的 draw.io 桌面绘图工具 | TypeScript |
+| [**monitor**](https://github.com/pengcunfu/monitor) | 熔岩网络安全事件应急处置系统：系统 / 进程 / 服务监控、阈值告警与多渠道通知 | Go / React |
 
-**开发环境 / 运维**
+**开发环境 / 运维 / 学习**
 
 | 项目 | 简介 | 技术 |
 |:---|:---|:---|
-| [**DevManager**](https://github.com/pengcunfu/DevManager) | 开发环境管理 | Python |
-| [**DevScripts**](https://github.com/pengcunfu/DevScripts) | 开发脚本集合 | Batchfile |
-| [**DevInstaller**](https://github.com/pengcunfu/DevInstaller) | 开发工具安装器 | — |
-| [**dev-box**](https://github.com/pengcunfu/dev-box) | 开发者工具箱 | Python |
-| [**CodeManager**](https://github.com/pengcunfu/CodeManager) | 代码管理工具 | Python |
-| [**deploy-upload**](https://github.com/pengcunfu/deploy-upload) | 服务器部署上传包 | Python |
-| [**RemoteFile**](https://github.com/pengcunfu/RemoteFile) | 远程文件管理 | Python |
-| [**DatabaseBackup**](https://github.com/pengcunfu/DatabaseBackup) | 数据库备份工具 | Python |
-| [**vscode-mysql-sync**](https://github.com/pengcunfu/vscode-mysql-sync) | 一键同步本地 MySQL 到远程的 VSCode 插件 | TypeScript |
-| [**vscode-workspace-sync**](https://github.com/pengcunfu/vscode-workspace-sync) | 通过 SSH/SFTP 同步工作空间到远程服务器 | TypeScript |
-
-**Web / 应用**
-
-| 项目 | 简介 | 技术 |
-|:---|:---|:---|
-| [**fireneb-shop**](https://github.com/pengcunfu/fireneb-shop) | 炎序星图 | PHP |
-| [**fireneb-aihub**](https://github.com/pengcunfu/fireneb-aihub) | FireNeb AI Hub | PHP |
-| [**academic-web**](https://github.com/pengcunfu/academic-web) | 学术系统前端 | Vue |
-| [**academic-server**](https://github.com/pengcunfu/academic-server) | 学术系统后端 | Java |
-| [**image-recognition-system**](https://github.com/pengcunfu/image-recognition-system) | 图像识别系统 | Vue |
-| [**weixin-official-accounts**](https://github.com/pengcunfu/weixin-official-accounts) | 微信公众号文章管理助手 | Python |
-| [**GoFile**](https://github.com/pengcunfu/GoFile) | 文件相关 Web 页面 | HTML |
-| [**hugo-blog**](https://github.com/pengcunfu/hugo-blog) | Hugo 博客 | HTML |
-
-**机器人 / 智能车**
-
-| 项目 | 简介 | 技术 |
-|:---|:---|:---|
-| [**Yushu_EDU_Robot**](https://github.com/pengcunfu/Yushu_EDU_Robot) | 宇树机器人教育版 | Python |
-| [**YushuRobotEDU**](https://github.com/pengcunfu/YushuRobotEDU) | 宇树机器人教育版服务 | Python |
-| [**YushuRobotPPT2IMG**](https://github.com/pengcunfu/YushuRobotPPT2IMG) | 宇树机器人 PPT 转图片服务 | Python |
-| [**origincar_ws**](https://github.com/pengcunfu/origincar_ws) | 智能车上位机 | Python |
-| [**origincar_client**](https://github.com/pengcunfu/origincar_client) | 智能车客户端 | Python |
-
-**小工具 / 库 / 学习**
-
-| 项目 | 简介 | 技术 |
-|:---|:---|:---|
-| [**lua-docs**](https://github.com/pengcunfu/lua-docs) | Lua 语言学习笔记 | Docs |
-| [**go-docs**](https://github.com/pengcunfu/go-docs) | Go 语言学习笔记 | Docs |
-| [**pcf-config**](https://github.com/pengcunfu/pcf-config) | 灵活的 Python YAML 配置库，支持热重载 | Python |
-| [**http-requests**](https://github.com/pengcunfu/http-requests) | 基于 Python 的 HTTP 网络请求测试工具 | Python |
-| [**internet-speed-test**](https://github.com/pengcunfu/internet-speed-test) | 网速测试小工具 | Python |
-| [**UdpDebug**](https://github.com/pengcunfu/UdpDebug) | UDP 调试工具 | Python |
-| [**image-convert**](https://github.com/pengcunfu/image-convert) | 图片格式转换 | Python |
-| [**GetFileHash**](https://github.com/pengcunfu/GetFileHash) | 文件哈希计算 | Python |
-| [**QRcodeGenerate**](https://github.com/pengcunfu/QRcodeGenerate) | 二维码生成 | Python |
-| [**simple-chat-python**](https://github.com/pengcunfu/simple-chat-python) | 简易聊天 | Python |
-| [**chrome-bookmark-clean**](https://github.com/pengcunfu/chrome-bookmark-clean) | Chrome 书签清理 | JavaScript |
-| [**clipboard-data**](https://github.com/pengcunfu/clipboard-data) | 剪贴板数据处理 | TypeScript |
-| [**WxMusic**](https://github.com/pengcunfu/WxMusic) | 微信音乐相关 | TypeScript |
-| [**wxmusic-python**](https://github.com/pengcunfu/wxmusic-python) | 微信音乐（Python） | Python |
+| [**DevScripts**](https://github.com/pengcunfu/DevScripts) | 跨平台开发脚本工具集，按程序分类的 60+ 脚本 | Shell |
+| [**vscode-workspace-sync**](https://github.com/pengcunfu/vscode-workspace-sync) | VSCode 扩展：通过 SSH/SFTP 将工作空间同步到远程服务器，支持智能过滤、并发上传与校验和 | TypeScript |
+| [**Learning**](https://github.com/pengcunfu/Learning) | 计算机基础学习仓库：中文知识文档 + 可运行代码，覆盖数据结构、OS、编译原理、ML、图形学等 | C++ |
+| [**china-characteristic-city**](https://github.com/pengcunfu/china-characteristic-city) | 中国特色城市静态网站：展示城市风貌、饮食、文化、历史与当地习惯 | Vue |
